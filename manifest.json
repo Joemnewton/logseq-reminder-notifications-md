@@ -1,7 +1,7 @@
 {
   "id": "logseq-reminder-plugin-md",
   "title": "Reminder Notifications",
-  "description": "Desktop reminders for scheduled blocks (Markdown graphs).",
+  "description": "Native desktop & in-app notifications for scheduled blocks. Features multiple warning times, quiet hours, and all-day reminders. Multi-platform (desktop/web/mobile). Markdown graphs only.",
   "author": "Joemnewton",
   "repo": "Joemnewton/logseq-reminder-notifications-md",
   "icon": "./icon.svg",
