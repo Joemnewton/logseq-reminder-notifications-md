@@ -1,7 +1,7 @@
 {
   "name": "logseq-reminder-notifications-markdown",
-  "version": "1.3.0",
-  "description": "Desktop reminders for scheduled blocks in Markdown/file graphs.",
+  "version": "1.4.0",
+  "description": "Native desktop & in-app notifications for scheduled blocks in Logseq Markdown graphs. Features multiple warning times, quiet hours, and all-day reminder support across desktop, web, and mobile.",
   "main": "index.js",
   "author": "Joemnewton",
   "repository": {
@@ -14,7 +14,7 @@
     "id": "logseq-reminder-notifications-markdown",
     "title": "Reminder Notifications",
     "icon": "./icon.svg",
-    "description": "Desktop reminders for scheduled Logseq Markdown graphs.",
+    "description": "Native desktop & in-app notifications for scheduled blocks. Multi-platform support (desktop/web/mobile) with multiple warning times, quiet hours, and all-day reminders. Markdown graphs only.",
     "repo": "Joemnewton/logseq-reminder-notifications-md"
   }
 }
